@@ -12,12 +12,12 @@ Goal: Complete all 103 videos with notes, coding practice, and consistent GitHub
 ## Week 1
 
 ### Day 1
-- [ ] 1 - Java Introduction
-- [ ] 2 - Java Development Kit (JDK) Setup
-- [ ] Notes complete
-- [ ] Code run complete
-- [ ] Practice problems complete
-- [ ] GitHub commit complete
+- [X] 1 - Java Introduction
+- [X] 2 - Java Development Kit (JDK) Setup
+- [X] Notes complete
+- [X] Code run complete
+- [X] Practice problems complete
+- [X] GitHub commit complete
 
 ### Day 2
 - [ ] 3 - First Code in Java
