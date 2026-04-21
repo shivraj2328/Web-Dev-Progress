@@ -28,12 +28,12 @@ Goal: Complete all 103 videos with notes, coding practice, and consistent GitHub
 - [X] GitHub commit complete
 
 ### Day 3
-- [ ] 5 - Variables in Java
-- [ ] 6 - Data types in Java
-- [ ] Notes complete
-- [ ] Code run complete
-- [ ] Practice problems complete
-- [ ] GitHub commit complete
+- [X] 5 - Variables in Java
+- [X] 6 - Data types in Java
+- [X] Notes complete
+- [X] Code run complete
+- [X] Practice problems complete
+- [X] GitHub commit complete
 
 ### Day 4
 - [ ] 7 - Literal in Java
