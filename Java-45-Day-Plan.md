@@ -20,12 +20,12 @@ Goal: Complete all 103 videos with notes, coding practice, and consistent GitHub
 - [X] GitHub commit complete
 
 ### Day 2
-- [ ] 3 - First Code in Java
-- [ ] 4 - How Java Works
-- [ ] Notes complete
-- [ ] Code run complete
-- [ ] Practice problems complete
-- [ ] GitHub commit complete
+- [X] 3 - First Code in Java
+- [X] 4 - How Java Works
+- [X] Notes complete
+- [X] Code run complete
+- [X] Practice problems complete
+- [X] GitHub commit complete
 
 ### Day 3
 - [ ] 5 - Variables in Java
